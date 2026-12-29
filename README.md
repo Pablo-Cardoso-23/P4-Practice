@@ -103,7 +103,7 @@ P4Practice/
 
 ```bash
 # 1. Clone o repositório
-git clone [https://github.com/Pablo-Cardoso-23/P4Practice.git](https://github.com/Pablo-Cardoso-23/P4Practice.git)
+git clone [https://github.com/Pablo-Cardoso-23/P4-Practice.git](https://github.com/Pablo-Cardoso-23/P4-Practice)
 cd P4Practice
 
 # 2. Crie e ative o ambiente virtual
